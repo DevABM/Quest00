@@ -2,19 +2,16 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Learned to create directory, file and add contents to the file and push it to git.
 
 ## Description
-TODO - How have you solved the problem?
+This is my first project.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+used IDE and Gitea. Here we have not used any tools to install
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+HAd to follow the instruction and execute it.
 
 ### The Core Team
 
