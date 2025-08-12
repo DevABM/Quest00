@@ -11,7 +11,7 @@ This is my first project.
 used IDE and Gitea. Here we have not used any tools to install
 
 ## Usage
-HAd to follow the instruction and execute it.
+Got used to the environment. Familarized with tools to create and submit project.
 
 ### The Core Team
 
